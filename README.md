@@ -13,7 +13,7 @@ Today I run a multilingual GenAI chatbot in production at Living Tours, from arc
 ## 🌟 Professional Experience
 
 ### AI & Web Developer @ Living Tours
-*Porto, Portugal · May 2026 – Present*
+*Porto, Portugal · May 2026 – Dec 2026*
 
 I own the full lifecycle of the Living Cruise GenAI chatbot, running in production in four languages (PT/EN/ES/FR).
 
